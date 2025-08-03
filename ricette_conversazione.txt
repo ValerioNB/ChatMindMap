@@ -1,0 +1,33 @@
+User: Ciao, sto cercando di creare un'app per organizzare le mie ricette di cucina. Potresti aiutarmi a pianificare la struttura?
+
+Assistant: Certo! Sarei felice di aiutarti a pianificare un'app per le ricette. Ecco una struttura che consiglio:
+
+1. **Database delle Ricette**: Organizza per categoria (primi, secondi, dolci)
+2. **Lista della Spesa**: Genera automaticamente dagli ingredienti
+3. **Pianificazione Menu**: Pianifica i pasti settimanali
+4. **Ricerca Avanzata**: Filtra per tempo di preparazione, difficoltà, ingredienti
+
+Vuoi che approfondiamo qualche aspetto specifico?
+
+User: Si, mi piacerebbe capire meglio come strutturare il database. Che campi dovrei includere per ogni ricetta?
+
+Assistant: Ottima domanda! Ecco una struttura completa per il database delle ricette:
+
+**Campi principali:**
+- ID univoco
+- Nome ricetta
+- Descrizione breve
+- Categoria (primo, secondo, contorno, dolce, etc.)
+- Difficoltà (facile, medio, difficile)
+- Tempo preparazione (minuti)
+- Tempo cottura (minuti)
+- Porzioni
+- Ingredienti (lista con quantità e unità di misura)
+- Procedimento (passaggi numerati)
+- Note e consigli
+- Tags (vegetariano, vegano, senza glutine, etc.)
+- Foto
+- Data creazione
+- Valutazione (stelle)
+
+Questa struttura ti permetterà di fare ricerche efficaci e di organizzare tutto perfettamente.
